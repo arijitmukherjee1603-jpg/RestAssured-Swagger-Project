@@ -1,0 +1,70 @@
+# ==========================
+# Maven
+# ==========================
+target/
+
+# ==========================
+# Eclipse
+# ==========================
+.project
+.classpath
+.settings/
+
+# ==========================
+# TestNG
+# ==========================
+test-output/
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+# ==========================
+# Reports
+# ==========================
+reports/
+allure-results/
+allure-report/
+surefire-reports/
+
+# ==========================
+# IntelliJ IDEA
+# ==========================
+.idea/
+*.iml
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# Environment Files
+# ==========================
+.env
+*.env
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.swp
+
+
+src/test/java/restAssured/
+src/test/java/restAssured/Day1.java
+src/test/java/restAssured/Day2.java
+src/test/java/day3/
+src/test/java/day4/
+src/test/java/day5/
+src/test/java/day6/
+src/test/java/day7/
+src/test/java/day8/
