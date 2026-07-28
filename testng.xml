@@ -10,8 +10,9 @@
 
   <test thread-count="5" name="PetTest">
     <classes>
-      <!--class name="api.test.DDT"/-->
+      <class name="api.test.DDT"/>
       <class name="api.test.UserTest"/>
+      <class name="api.test.PetTest"/>
     </classes>
   </test> <!-- PetTest -->
 </suite> <!-- PetTestSuite -->

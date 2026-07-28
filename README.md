@@ -1,26 +1,27 @@
-# 🚀 RestAssured Swagger API Automation Framework
+# 🚀 Rest Assured Swagger Petstore API Automation Framework
 
-A robust API Automation Testing Framework built using **Java, Rest Assured, TestNG, and Maven** for testing RESTful APIs documented with **Swagger/OpenAPI**.
+A scalable **REST API Automation Testing Framework** built using **Java, Rest Assured, TestNG, and Maven** for automating the Swagger Petstore APIs.
 
-This project follows industry-standard automation practices, including reusable utilities, data-driven testing, logging, and reporting.
+The framework follows industry-standard automation practices such as **Page-like endpoint design, reusable utilities, POJO-based payloads, logging, reporting, and data-driven testing**.
 
 ---
 
-## 📌 Tech Stack
+# 📌 Tech Stack
 
 - Java
 - Rest Assured
 - TestNG
 - Maven
 - Log4j2
-- JSON
-- Jackson / Gson
+- Extent Reports
+- Java Faker
+- Jackson
 - Swagger (OpenAPI)
 - Git & GitHub
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```
 ApiTesting
@@ -28,18 +29,22 @@ ApiTesting
 ├── src
 │   ├── main
 │   │   ├── java
+│   │   │   ├── api.endpoints
+│   │   │   ├── api.payload
+│   │   │   └── api.utilities
+│   │   │
 │   │   └── resources
 │   │
 │   └── test
 │       ├── java
-│       │   ├── api.endpoints
-│       │   ├── api.payload
-│       │   ├── api.test
-│       │   └── api.utilities
+│       │   └── api.test
 │       │
 │       └── resources
+│           └── images
 │
 ├── testData
+├── logs
+├── test-output
 ├── pom.xml
 ├── testng.xml
 └── README.md
@@ -47,58 +52,68 @@ ApiTesting
 
 ---
 
-## ✨ Features
+# ✨ Features
 
 - REST API Automation
 - CRUD API Testing
-- Request & Response Validation
+- POJO-based Request Payloads
+- Request Specification using Rest Assured
+- Response Validation
 - Status Code Validation
 - Header Validation
 - JSON Response Validation
-- Logging using Log4j2
-- Data-Driven Testing
-- Reusable Utility Classes
+- Java Faker for Dynamic Test Data
+- Log4j2 Logging
+- Extent Reports
+- TestNG Framework
+- Test Dependency using `dependsOnMethods`
 - Maven Build Management
-- TestNG Test Execution
+- Command Line Test Execution
+- Reusable Endpoint Classes
 
 ---
 
-## 🧪 API Operations Covered
+# 🧪 Modules Covered
 
-### User Module
+## ✅ User Module
 
 - Create User
 - Get User
 - Update User
 - Delete User
 
-### Pet Module
+---
+
+## ✅ Pet Module
 
 - Add Pet
+- Get Pet by ID
 - Update Pet
-- Find Pet
 - Delete Pet
-
-### Store Module
-
-- Place Order
-- Get Order
-- Delete Order
+- Verify Deleted Pet
+- Find Pets by Status
+- Upload Pet Image
 
 ---
 
-## ⚙️ Prerequisites
+## 🚧 Store Module
 
-- Java 17+ (or your project version)
+Coming Soon
+
+---
+
+# ⚙️ Prerequisites
+
+- Java 17+
 - Maven
 - Eclipse IDE
 - Git
 
 ---
 
-## ▶️ How to Run
+# ▶️ Running the Project
 
-### Clone the Repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/<YOUR_USERNAME>/RestAssured-Swagger-Project.git
@@ -110,10 +125,16 @@ git clone https://github.com/<YOUR_USERNAME>/RestAssured-Swagger-Project.git
 cd RestAssured-Swagger-Project
 ```
 
-### Install Dependencies
+### Clean Project
 
 ```bash
-mvn clean install
+mvn clean
+```
+
+### Compile Project
+
+```bash
+mvn compile
 ```
 
 ### Execute Tests
@@ -122,53 +143,69 @@ mvn clean install
 mvn test
 ```
 
-Or execute using:
+### Execute Complete Build
+
+```bash
+mvn clean test
+```
+
+You can also execute the suite using:
 
 - `testng.xml`
 - Eclipse TestNG Runner
 
 ---
 
-## 📊 Reporting
+# 📊 Reporting
 
 - TestNG Reports
-- Console Logs
-- Log4j2 Logging
+- Extent Reports
+- Log4j2 Logs
+- Maven Surefire Reports
 
 ---
 
-## 📁 Test Data
+# 📁 Test Data
 
-Test data is stored inside the `testData` folder for easy maintenance and data-driven execution.
-
----
-
-## 🎯 Project Goals
-
-- Build a scalable API automation framework.
-- Follow industry-standard project structure.
-- Demonstrate API automation skills using Rest Assured.
-- Showcase reusable and maintainable test design.
+- Java Faker
+- JSON Payloads
+- Image Upload Resources
 
 ---
 
-## 🛠 Future Enhancements
+# 🎯 Framework Highlights
+
+- Layered Project Structure
+- Reusable Endpoint Methods
+- POJO Serialization
+- Dynamic Test Data
+- API Chaining
+- Maven Integration
+- TestNG Integration
+- Logging & Reporting
+- Easily Extendable for New APIs
+
+---
+
+# 🛠 Planned Enhancements
 
 - JSON Schema Validation
-- Extent Reports
-- Allure Reports
-- CI/CD using Jenkins
+- Data Providers
+- Negative Test Scenarios
+- Store Module Automation
+- CI/CD with Jenkins
 - GitHub Actions
 - Docker Integration
 
 ---
 
-## 👨‍💻 Author
+# 👨‍💻 Author
 
 **Arijit Mukherjee**
 
-- GitHub: https://github.com/arijitmukherjee1603-jpg
+GitHub:
+https://github.com/arijitmukherjee1603-jpg
 
 ---
 
-## ⭐ If you found this project useful, consider giving it a star!
+## ⭐ If you found this project useful, consider giving it a Star!
